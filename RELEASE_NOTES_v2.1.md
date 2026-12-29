@@ -14,11 +14,11 @@
 
 | 文件 | 平台 | 用法 |
 | --- | --- | --- |
-| `无限制全员格斗-macOS-arm64.dmg` | macOS（Apple 芯片） | 打开 dmg 拖进「应用程序」；首次启动右键「打开」绕过 Gatekeeper（ad-hoc 签名，未公证） |
-| `无限制全员格斗-macOS-arm64.zip` | macOS | 同上，解压出 `.app` |
-| `无限制全员格斗-Android-v2.1.apk` | Android arm64 | 直接安装；debug 证书签名，装过旧版的会视为同签名覆盖 |
-| `无限制全员格斗.exe` | Windows x64 | 双击即玩（pck 已内嵌） |
-| `UnlimitedBrawl-iOS-Xcode工程.zip` | iOS | 解压后用 Xcode 打开 `ios/UnlimitedBrawl.xcodeproj`，把 Team 换成自己的 Apple ID，选真机 Run |
+| `UnlimitedBrawl-v2.1-macos-arm64.dmg` | macOS（Apple 芯片） | 打开 dmg 拖进「应用程序」；首次启动右键「打开」绕过 Gatekeeper（ad-hoc 签名，未公证） |
+| `UnlimitedBrawl-v2.1-macos-arm64.zip` | macOS | 同上，解压出 `.app` |
+| `UnlimitedBrawl-v2.1-android-arm64.apk` | Android arm64 | 直接安装；debug 证书签名，装过旧版的会视为同签名覆盖 |
+| `UnlimitedBrawl-v2.1-windows-x64.exe` | Windows x64 | 双击即玩（pck 已内嵌） |
+| `UnlimitedBrawl-v2.1-ios-xcodeproj.zip` | iOS | 解压后用 Xcode 打开 `ios/UnlimitedBrawl.xcodeproj`，把 Team 换成自己的 Apple ID，选真机 Run |
 
 > iOS 说明：这机器上没有 Apple 签名证书，也缺 iOS 平台组件，所以只能给可编译的 Xcode 工程。工程里 `DEVELOPMENT_TEAM = ABCDE12345` 是占位，必须改。
 > 工程里不含 Game Center / 推送等能力，纯单机，个人免费账号 7 天签名即可自用。
