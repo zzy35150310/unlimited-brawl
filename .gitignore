@@ -1,0 +1,21 @@
+# Godot 4 缓存与导入产物
+.godot/
+*.translation
+
+# 导出产物（体积大，走 GitHub Releases 分发，不进仓库）
+build/
+export_credential.json
+
+# 签名密钥：绝对不要公开
+*.keystore
+*.jks
+*.idsig
+release_credentials.cfg
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.idea/
+.vscode/

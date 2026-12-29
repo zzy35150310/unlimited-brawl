@@ -1,0 +1,17 @@
+{
+  "id": "dadajiao",
+  "name": "大狗叫",
+  "title": "一犬当关",
+  "stats": {
+    "hp": 88, "walk": 175, "jump_v": -470, "energy_max": 100, "energy_regen": 11,
+    "atk_mul": 1.12, "dash_speed": 760,
+    "growth": {"hp": 5, "atk": 0.03}
+  },
+  "sprite": {"sheet": "res://assets/fighters/dadajiao/sheet.png", "scale": 0.72},
+  "moves": {
+    "light": {"name": "咬", "startup": 4, "active": 3, "recovery": 6, "dmg": 6, "range": 44, "kb": 150},
+    "heavy": {"name": "狂吠撕咬", "startup": 8, "active": 3, "recovery": 9, "dmg": 12, "range": 54, "kb": 330},
+    "skill1": {"name": "震天咆哮", "type": "aoe", "startup": 10, "active": 4, "recovery": 14, "dmg": 14, "radius": 130, "kb": 420, "energy": 30},
+    "skill2": {"name": "疯犬冲锋", "type": "dash_attack", "startup": 8, "active": 10, "recovery": 14, "dmg": 20, "range": 420, "kb": 500, "energy": 55}
+  }
+}

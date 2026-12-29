@@ -1,0 +1,77 @@
+{
+ "id": "chayi",
+ "name": "来杯好茶",
+ "title": "摇一摇",
+ "side": "neutral",
+ "body_color": [
+  0.9,
+  0.9,
+  0.95
+ ],
+ "element_color": [
+  0.7,
+  0.5,
+  0.9
+ ],
+ "stats": {
+  "hp": 110,
+  "walk": 160,
+  "jump_v": -520,
+  "energy_regen": 12,
+  "energy_max": 100,
+  "growth": {
+   "hp": 5,
+   "atk": 0.03
+  }
+ },
+ "moves": {
+  "light": {
+   "dmg": 6,
+   "startup": 3,
+   "active": 3,
+   "recovery": 5,
+   "range": 45,
+   "kb": 120,
+   "hitstop": 0.05
+  },
+  "heavy": {
+   "dmg": 12,
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "range": 55,
+   "kb": 300,
+   "hitstop": 0.08
+  },
+  "skill1": {
+   "name": "摇一摇·吸收",
+   "type": "counter",
+   "cost": 20,
+   "dmg": 0,
+   "startup": 6,
+   "active": 30,
+   "recovery": 5,
+   "hitstop": 0.0
+  },
+  "skill2": {
+   "name": "摇一摇·奶茶弹",
+   "type": "projectile",
+   "cost": 35,
+   "dmg": 18,
+   "startup": 8,
+   "active": 3,
+   "recovery": 10,
+   "range": 300,
+   "kb": 320,
+   "hitstop": 0.08
+  }
+ },
+ "sprite": {
+  "sheet": "res://assets/fighters/chayi/sheet.png",
+  "scale": 0.5
+ },
+ "boss_unlock": true,
+ "learned": [
+  "k1"
+ ]
+}

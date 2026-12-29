@@ -1,0 +1,55 @@
+{
+ "id": 10,
+ "title": "第10章 · 笑脸降临",
+ "levels": [
+  {
+   "id": "c10_l0",
+   "enemy": "zhaolaoshi",
+   "arena": "valley",
+   "enemy_hp_boost": 60,
+   "ai": {
+    "aggression": 0.6,
+    "reaction": 0.55,
+    "block_chance": 0.35,
+    "skill_chance": 0.4,
+    "mistake_rate": 0.15
+   },
+   "reward": {
+    "exp": 250
+   }
+  },
+  {
+   "id": "c10_l1",
+   "enemy": "verity",
+   "arena": "citadel",
+   "enemy_hp_boost": 80,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.4,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 300
+   }
+  },
+  {
+   "id": "c10_l2",
+   "enemy": "verity",
+   "arena": "citadel",
+   "boss": true,
+   "enemy_hp_boost": 120,
+   "ai": {
+    "aggression": 0.8,
+    "reaction": 0.75,
+    "block_chance": 0.5,
+    "skill_chance": 0.6,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 400
+   }
+  }
+ ]
+}

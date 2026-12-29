@@ -1,0 +1,54 @@
+{
+ "id": 17,
+ "title": "第17章 · 牛气冲天",
+ "levels": [
+  {
+   "id": "c17_l0",
+   "enemy": "pangmao",
+   "arena": "valley",
+   "enemy_hp_boost": 130,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 400
+   }
+  },
+  {
+   "id": "c17_l1",
+   "enemy": "zhangxuefeng",
+   "arena": "valley",
+   "enemy_hp_boost": 130,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 420
+   }
+  },
+  {
+   "id": "c17_l2",
+   "enemy": "niulai",
+   "arena": "valley",
+   "enemy_hp_boost": 260,
+   "ai": {
+    "aggression": 0.92,
+    "reaction": 0.9,
+    "block_chance": 0.7,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 500
+   }
+  }
+ ]
+}

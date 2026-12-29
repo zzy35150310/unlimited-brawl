@@ -1,0 +1,55 @@
+{
+ "id": 2,
+ "title": "第2章 · 胖猫发威",
+ "levels": [
+  {
+   "id": "c2_l0",
+   "enemy": "naiwa",
+   "arena": "citadel",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.41,
+    "reaction": 0.39,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 100
+   }
+  },
+  {
+   "id": "c2_l1",
+   "enemy": "pangmao",
+   "arena": "citadel",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.59,
+    "reaction": 0.54,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 125
+   }
+  },
+  {
+   "id": "c2_l2",
+   "enemy": "pangmao",
+   "arena": "citadel",
+   "enemy_hp_boost": 50,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 150
+   },
+   "boss": true
+  }
+ ]
+}

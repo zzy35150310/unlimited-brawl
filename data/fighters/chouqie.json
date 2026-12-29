@@ -1,0 +1,47 @@
+{
+ "id": "chouqie",
+ "name": "臭企鹅",
+ "title": "抱石护身",
+ "auto_heal": {
+  "name": "抱石回血",
+  "threshold": 0.45,
+  "amount": 26,
+  "cd": 15.0,
+  "icon": "res://assets/icons/heart-bottle.png"
+ },
+ "stats": {
+  "hp": 120, "walk": 125, "jump_v": -430, "energy_max": 110, "energy_regen": 10,
+  "atk_mul": 1.0, "dash_speed": 850,
+  "growth": {"hp": 6, "atk": 0.03}
+ },
+ "sprite": {"sheet": "res://assets/fighters/chouqie/sheet.png", "scale": 0.52},
+ "moves": {
+  "light": {"name": "啄", "dmg": 6, "startup": 4, "active": 3, "recovery": 6, "range": 46, "kb": 130, "hitstop": 0.06},
+  "heavy": {"name": "肚皮顶", "dmg": 12, "startup": 9, "active": 4, "recovery": 12, "range": 56, "kb": 320, "hitstop": 0.08},
+  "skill1": {
+   "name": "拿石头砸",
+   "type": "projectile",
+   "texture": "res://assets/fighters/chouqie/stone.png",
+   "cost": 30,
+   "dmg": 16,
+   "speed": 520,
+   "kb": 260,
+   "startup": 12,
+   "active": 3,
+   "recovery": 12,
+   "range": 40
+  },
+  "skill2": {
+   "name": "企鹅压震",
+   "type": "aoe",
+   "cost": 45,
+   "dmg": 17,
+   "radius": 140,
+   "kb": 440,
+   "startup": 12,
+   "active": 4,
+   "recovery": 14,
+   "range": 40
+  }
+ }
+}

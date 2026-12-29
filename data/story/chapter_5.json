@@ -1,0 +1,55 @@
+{
+ "id": 5,
+ "title": "第5章 · 臭企鹅的石头",
+ "levels": [
+  {
+   "id": "c5_l0",
+   "enemy": "niulai",
+   "arena": "valley",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.5,
+    "reaction": 0.45,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 160
+   }
+  },
+  {
+   "id": "c5_l1",
+   "enemy": "chouqie",
+   "arena": "valley",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.65,
+    "reaction": 0.6,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 185
+   }
+  },
+  {
+   "id": "c5_l2",
+   "enemy": "chouqie",
+   "arena": "valley",
+   "enemy_hp_boost": 65,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 210
+   },
+   "boss": true
+  }
+ ]
+}

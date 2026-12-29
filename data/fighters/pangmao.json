@@ -1,0 +1,83 @@
+{
+ "id": "pangmao",
+ "name": "胖猫",
+ "title": "橘座本座",
+ "side": "villain",
+ "body_color": [
+  0.9,
+  0.55,
+  0.25
+ ],
+ "element_color": [
+  0.95,
+  0.6,
+  0.3
+ ],
+ "auto_heal": {
+  "name": "麦当劳",
+  "threshold": 0.4,
+  "amount": 35,
+  "cd": 16.0
+ },
+ "stats": {
+  "hp": 140,
+  "walk": 105,
+  "jump_v": -400,
+  "energy_regen": 8,
+  "energy_max": 100,
+  "growth": {
+   "hp": 7,
+   "atk": 0.03
+  }
+ },
+ "moves": {
+  "light": {
+   "dmg": 7,
+   "startup": 5,
+   "active": 3,
+   "recovery": 7,
+   "range": 48,
+   "kb": 140,
+   "hitstop": 0.06
+  },
+  "heavy": {
+   "dmg": 14,
+   "startup": 10,
+   "active": 4,
+   "recovery": 13,
+   "range": 62,
+   "kb": 340,
+   "hitstop": 0.1
+  },
+  "skill1": {
+   "name": "麦当劳投掷",
+   "type": "projectile",
+   "cost": 30,
+   "dmg": 14,
+   "speed": 500,
+   "kb": 260,
+   "startup": 10,
+   "active": 3,
+   "recovery": 12,
+   "range": 40,
+   "texture": "res://assets/fighters/pangmao/fries.png"
+  },
+  "skill2": {
+   "name": "泰山压顶",
+   "type": "dash_attack",
+   "cost": 40,
+   "dmg": 20,
+   "dash_speed": 680,
+   "kb": 320,
+   "startup": 7,
+   "active": 10,
+   "recovery": 14,
+   "range": 52,
+   "hitstop": 0.09
+  }
+ },
+ "sprite": {
+  "sheet": "res://assets/fighters/pangmao/sheet.png",
+  "scale": 0.5
+ }
+}

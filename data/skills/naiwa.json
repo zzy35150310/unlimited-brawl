@@ -1,0 +1,106 @@
+{
+ "nodes": [
+  {
+   "id": "k1",
+   "name": "狂笑·强化",
+   "desc": "技能1伤害+6",
+   "cost": 1,
+   "requires": [],
+   "effects": {
+    "move_mods": {
+     "skill1.dmg": 6
+    }
+   },
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k2",
+   "name": "蛙泳健将",
+   "desc": "最大HP+25",
+   "cost": 1,
+   "requires": [
+    "k1"
+   ],
+   "effects": {
+    "stat_mods": {
+     "hp": 25
+    }
+   },
+   "icon": "res://assets/icons/wingfoot.png"
+  },
+  {
+   "id": "k3",
+   "name": "深喉喷射",
+   "desc": "技能2（呕吐喷射）解锁",
+   "cost": 2,
+   "requires": [
+    "k1"
+   ],
+   "effects": {
+    "unlock_move": "skill2"
+   },
+   "icon": "res://assets/icons/wind-slap.png"
+  },
+  {
+   "id": "k4",
+   "name": "浓稠呕吐物",
+   "desc": "呕吐区持续伤害+3",
+   "cost": 1,
+   "requires": [
+    "k3"
+   ],
+   "effects": {
+    "move_mods": {
+     "skill2.zone_dmg": 3
+    }
+   },
+   "icon": "res://assets/icons/wind-slap.png"
+  },
+  {
+   "id": "k5",
+   "name": "呱呱护体",
+   "desc": "最大HP+40",
+   "cost": 2,
+   "requires": [
+    "k2"
+   ],
+   "effects": {
+    "stat_mods": {
+     "hp": 40
+    }
+   },
+   "icon": "res://assets/icons/shield-bounces.png"
+  },
+  {
+   "id": "k6",
+   "name": "蛙扑咬",
+   "desc": "轻击伤害+3",
+   "cost": 2,
+   "requires": [
+    "k4"
+   ],
+   "effects": {
+    "move_mods": {
+     "light.dmg": 3
+    }
+   },
+   "icon": "res://assets/icons/broadsword.png"
+  },
+  {
+   "id": "k7",
+   "name": "呱王奥义",
+   "desc": "重击伤害+6",
+   "cost": 3,
+   "requires": [
+    "k6",
+    "k5"
+   ],
+   "effects": {
+    "move_mods": {
+     "heavy.dmg": 6
+    }
+   },
+   "icon": "res://assets/icons/lightning-storm.png"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 14,
+  "title": "第14章 · 冰红茶之约",
+  "levels": [
+    {
+      "id": "c14_l0",
+      "enemy": "naiwa",
+      "arena": "valley",
+      "enemy_hp_boost": 300,
+      "ai": {
+        "aggression": 0.91,
+        "reaction": 0.94,
+        "block_chance": 0.7,
+        "skill_chance": 0.7,
+        "mistake_rate": 0.02
+      },
+      "reward": {
+        "exp": 330
+      }
+    },
+    {
+      "id": "c14_l1",
+      "enemy": "pangmao",
+      "arena": "citadel",
+      "enemy_hp_boost": 312,
+      "ai": {
+        "aggression": 0.95,
+        "reaction": 0.95,
+        "block_chance": 0.74,
+        "skill_chance": 0.75,
+        "mistake_rate": 0.02
+      },
+      "reward": {
+        "exp": 350
+      }
+    },
+    {
+      "id": "c14_l2",
+      "enemy": "laoda",
+      "arena": "valley",
+      "boss": true,
+      "enemy_hp_boost": 324,
+      "ai": {
+        "aggression": 0.95,
+        "reaction": 0.95,
+        "block_chance": 0.75,
+        "skill_chance": 0.8,
+        "mistake_rate": 0.02
+      },
+      "reward": {
+        "exp": 450
+      }
+    }
+  ]
+}

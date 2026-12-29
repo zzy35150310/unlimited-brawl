@@ -1,0 +1,79 @@
+{
+ "id": "verity",
+ "name": "Verity",
+ "title": "黄色笑脸",
+ "side": "villain",
+ "hidden": true,
+ "body_color": [
+  1.0,
+  0.8,
+  0.0
+ ],
+ "element_color": [
+  1.0,
+  0.85,
+  0.2
+ ],
+ "stats": {
+  "hp": 95,
+  "walk": 170,
+  "jump_v": -520,
+  "energy_regen": 10,
+  "energy_max": 100,
+  "growth": {
+   "hp": 4,
+   "atk": 0.03
+  }
+ },
+ "moves": {
+  "light": {
+   "dmg": 6,
+   "startup": 3,
+   "active": 3,
+   "recovery": 5,
+   "range": 45,
+   "kb": 120,
+   "hitstop": 0.05
+  },
+  "heavy": {
+   "dmg": 12,
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "range": 55,
+   "kb": 300,
+   "hitstop": 0.08
+  },
+  "skill1": {
+   "name": "滚滚球",
+   "type": "dash_attack",
+   "cost": 30,
+   "dmg": 14,
+   "dash_speed": 700,
+   "startup": 5,
+   "active": 4,
+   "recovery": 10,
+   "hitstop": 0.06
+  },
+  "skill2": {
+   "name": "弹跳重击",
+   "type": "sky_slam",
+   "cost": 40,
+   "dmg": 22,
+   "radius": 200,
+   "kb": 360,
+   "startup": 12,
+   "active": 2,
+   "recovery": 14,
+   "hitstop": 0.1
+  }
+ },
+ "sprite": {
+  "sheet": "res://assets/fighters/verity/sheet.png",
+  "scale": 0.5
+ },
+ "boss_unlock": true,
+ "learned": [
+  "k1"
+ ]
+}

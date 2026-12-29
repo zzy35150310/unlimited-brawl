@@ -1,0 +1,55 @@
+{
+ "id": 6,
+ "title": "第6章 · 耄耋的纸筒",
+ "levels": [
+  {
+   "id": "c6_l0",
+   "enemy": "chouqie",
+   "arena": "citadel",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.53,
+    "reaction": 0.47,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 180
+   }
+  },
+  {
+   "id": "c6_l1",
+   "enemy": "jumao",
+   "arena": "citadel",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.67,
+    "reaction": 0.62,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 205
+   }
+  },
+  {
+   "id": "c6_l2",
+   "enemy": "jumao",
+   "arena": "citadel",
+   "enemy_hp_boost": 70,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 230
+   },
+   "boss": true
+  }
+ ]
+}

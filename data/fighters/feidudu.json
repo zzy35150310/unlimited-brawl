@@ -1,0 +1,17 @@
+{
+  "id": "feidudu",
+  "name": "肥嘟嘟",
+  "title": "以肥制胖",
+  "stats": {
+    "hp": 150, "walk": 95, "jump_v": -380, "energy_max": 100, "energy_regen": 9,
+    "atk_mul": 1.0, "dash_speed": 640,
+    "growth": {"hp": 9, "atk": 0.02}
+  },
+  "sprite": {"sheet": "res://assets/fighters/feidudu/sheet.png", "scale": 0.72},
+  "moves": {
+    "light": {"name": "蹭", "startup": 5, "active": 4, "recovery": 8, "dmg": 7, "range": 50, "kb": 170},
+    "heavy": {"name": "肚皮压", "startup": 11, "active": 4, "recovery": 13, "dmg": 15, "range": 62, "kb": 380},
+    "skill1": {"name": "泰山压顶", "type": "aoe", "startup": 12, "active": 5, "recovery": 16, "dmg": 22, "radius": 150, "kb": 500, "energy": 40},
+    "skill2": {"name": "点外卖", "type": "takeout", "startup": 8, "active": 2, "recovery": 12, "dmg": 0, "heal": 45, "max_up": 12, "cd": 22}
+  }
+}

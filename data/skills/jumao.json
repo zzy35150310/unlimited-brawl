@@ -1,0 +1,40 @@
+{
+ "nodes": [
+  {
+   "id": "k1",
+   "name": "嘶吼·强化",
+   "desc": "技能1伤害+6",
+   "cost": 1,
+   "requires": [],
+   "effects": {"move_mods": {"skill1.dmg": 6}},
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k2",
+   "name": "猫有九命",
+   "desc": "最大HP+25",
+   "cost": 1,
+   "requires": ["k1"],
+   "effects": {"stat_mods": {"hp": 25}},
+   "icon": "res://assets/icons/heart-bottle.png"
+  },
+  {
+   "id": "k3",
+   "name": "哈气·强化",
+   "desc": "技能2伤害+8",
+   "cost": 2,
+   "requires": ["k1"],
+   "effects": {"move_mods": {"skill2.dmg": 8}},
+   "icon": "res://assets/icons/lightning-storm.png"
+  },
+  {
+   "id": "k4",
+   "name": "利爪",
+   "desc": "攻击+8%",
+   "cost": 1,
+   "requires": ["k2"],
+   "effects": {"stat_mods": {"atk": 0.08}},
+   "icon": "res://assets/icons/broadsword.png"
+  }
+ ]
+}

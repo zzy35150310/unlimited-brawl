@@ -1,0 +1,55 @@
+{
+ "id": 13,
+ "title": "第13章 · 来杯好茶",
+ "levels": [
+  {
+   "id": "c13_l0",
+   "enemy": "feidudu",
+   "arena": "valley",
+   "enemy_hp_boost": 265,
+   "ai": {
+    "aggression": 0.86,
+    "reaction": 0.9,
+    "block_chance": 0.65,
+    "skill_chance": 0.65,
+    "mistake_rate": 0.04
+   },
+   "reward": {
+    "exp": 300
+   }
+  },
+  {
+   "id": "c13_l1",
+   "enemy": "dadajiao",
+   "arena": "citadel",
+   "enemy_hp_boost": 277,
+   "ai": {
+    "aggression": 0.93,
+    "reaction": 0.95,
+    "block_chance": 0.69,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.04
+   },
+   "reward": {
+    "exp": 320
+   }
+  },
+  {
+   "id": "c13_l2",
+   "enemy": "chayi",
+   "arena": "valley",
+   "boss": true,
+   "enemy_hp_boost": 289,
+   "ai": {
+    "aggression": 0.95,
+    "reaction": 0.95,
+    "block_chance": 0.73,
+    "skill_chance": 0.75,
+    "mistake_rate": 0.04
+   },
+   "reward": {
+    "exp": 420
+   }
+  }
+ ]
+}

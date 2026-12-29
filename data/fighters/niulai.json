@@ -1,0 +1,17 @@
+{
+  "id": "niulai",
+  "name": "牛来",
+  "title": "牛气冲天",
+  "stats": {
+    "hp": 135, "walk": 110, "jump_v": -400, "energy_max": 100, "energy_regen": 8,
+    "atk_mul": 1.05, "dash_speed": 700,
+    "growth": {"hp": 8, "atk": 0.025}
+  },
+  "sprite": {"sheet": "res://assets/fighters/niulai/sheet.png", "scale": 0.72},
+  "moves": {
+    "light": {"name": "顶", "startup": 6, "active": 3, "recovery": 8, "dmg": 7, "range": 48, "kb": 190},
+    "heavy": {"name": "牛角挑", "startup": 10, "active": 3, "recovery": 12, "dmg": 14, "range": 58, "kb": 400},
+    "skill1": {"name": "蛮牛冲撞", "type": "dash_attack", "startup": 10, "active": 10, "recovery": 16, "dmg": 22, "range": 460, "kb": 550, "energy": 35},
+    "skill2": {"name": "犁地飞牛", "type": "dash_attack", "startup": 12, "active": 14, "recovery": 18, "dmg": 30, "range": 560, "kb": 650, "energy": 60}
+  }
+}

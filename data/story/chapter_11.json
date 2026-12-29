@@ -1,0 +1,55 @@
+{
+ "id": 11,
+ "title": "第11章 · 震惊甲亢哥",
+ "levels": [
+  {
+   "id": "c11_l0",
+   "enemy": "naiwa",
+   "arena": "valley",
+   "enemy_hp_boost": 195,
+   "ai": {
+    "aggression": 0.78,
+    "reaction": 0.81,
+    "block_chance": 0.55,
+    "skill_chance": 0.55,
+    "mistake_rate": 0.06
+   },
+   "reward": {
+    "exp": 240
+   }
+  },
+  {
+   "id": "c11_l1",
+   "enemy": "pangmao",
+   "arena": "citadel",
+   "enemy_hp_boost": 207,
+   "ai": {
+    "aggression": 0.83,
+    "reaction": 0.86,
+    "block_chance": 0.59,
+    "skill_chance": 0.6,
+    "mistake_rate": 0.06
+   },
+   "reward": {
+    "exp": 260
+   }
+  },
+  {
+   "id": "c11_l2",
+   "enemy": "jiakang",
+   "arena": "valley",
+   "boss": true,
+   "enemy_hp_boost": 219,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.93,
+    "block_chance": 0.63,
+    "skill_chance": 0.65,
+    "mistake_rate": 0.06
+   },
+   "reward": {
+    "exp": 360
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mj",
+  "name": "Mj",
+  "title": "引路人",
+  "hidden": true,
+  "stats": {
+    "hp": 70,
+    "walk": 105,
+    "jump_v": -400,
+    "energy_max": 100,
+    "energy_regen": 6,
+    "atk_mul": 1.0,
+    "dash_speed": 500,
+    "growth": {"hp": 0, "atk": 0.0}
+  },
+  "sprite": {"sheet": "res://assets/fighters/mj/sheet.png", "scale": 0.62},
+  "moves": {
+    "light": {"name": "点拨", "startup": 5, "active": 3, "recovery": 7, "dmg": 5, "range": 46, "kb": 160},
+    "heavy": {"name": "认真一掌", "startup": 9, "active": 3, "recovery": 10, "dmg": 9, "range": 52, "kb": 300}
+  }
+}

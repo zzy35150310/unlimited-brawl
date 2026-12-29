@@ -1,0 +1,55 @@
+{
+ "id": 4,
+ "title": "第4章 · 牛气冲天",
+ "levels": [
+  {
+   "id": "c4_l0",
+   "enemy": "zhangxuefeng",
+   "arena": "citadel",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.47,
+    "reaction": 0.43,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 140
+   }
+  },
+  {
+   "id": "c4_l1",
+   "enemy": "niulai",
+   "arena": "citadel",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.63,
+    "reaction": 0.58,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 165
+   }
+  },
+  {
+   "id": "c4_l2",
+   "enemy": "niulai",
+   "arena": "citadel",
+   "enemy_hp_boost": 60,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 190
+   },
+   "boss": true
+  }
+ ]
+}

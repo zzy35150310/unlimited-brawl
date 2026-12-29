@@ -1,0 +1,55 @@
+{
+  "id": 15,
+  "title": "第15章 · 最终对决·全明星",
+  "levels": [
+    {
+      "id": "c15_l0",
+      "enemy": "laoda",
+      "arena": "valley",
+      "enemy_hp_boost": 335,
+      "ai": {
+        "aggression": 0.95,
+        "reaction": 0.95,
+        "block_chance": 0.75,
+        "skill_chance": 0.75,
+        "mistake_rate": 0.02
+      },
+      "reward": {
+        "exp": 360
+      }
+    },
+    {
+      "id": "c15_l1",
+      "enemy": "naiwa",
+      "arena": "citadel",
+      "enemy_hp_boost": 347,
+      "ai": {
+        "aggression": 0.95,
+        "reaction": 0.95,
+        "block_chance": 0.75,
+        "skill_chance": 0.8,
+        "mistake_rate": 0.02
+      },
+      "reward": {
+        "exp": 380
+      }
+    },
+    {
+      "id": "c15_l2",
+      "enemy": "laoda",
+      "arena": "valley",
+      "boss": true,
+      "enemy_hp_boost": 449,
+      "ai": {
+        "aggression": 0.95,
+        "reaction": 0.95,
+        "block_chance": 0.75,
+        "skill_chance": 0.8,
+        "mistake_rate": 0.02
+      },
+      "reward": {
+        "exp": 480
+      }
+    }
+  ]
+}

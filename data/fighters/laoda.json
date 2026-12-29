@@ -1,0 +1,83 @@
+{
+ "id": "laoda",
+ "name": "牢大",
+ "title": "冰红茶之神",
+ "side": "villain",
+ "body_color": [
+  0.45,
+  0.3,
+  0.65
+ ],
+ "element_color": [
+  0.55,
+  0.35,
+  0.8
+ ],
+ "shield_hp": 60,
+ "auto_heal": {
+  "name": "冰红茶",
+  "threshold": 0.4,
+  "amount": 35,
+  "cd": 15.0,
+  "icon": "res://assets/fx/ice_tea.png"
+ },
+ "stats": {
+  "hp": 125,
+  "walk": 150,
+  "jump_v": -480,
+  "energy_regen": 10,
+  "energy_max": 110,
+  "growth": {
+   "hp": 6,
+   "atk": 0.035
+  }
+ },
+ "moves": {
+  "light": {
+   "dmg": 7,
+   "startup": 3,
+   "active": 3,
+   "recovery": 5,
+   "range": 48,
+   "kb": 130,
+   "hitstop": 0.06
+  },
+  "heavy": {
+   "dmg": 13,
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "range": 62,
+   "kb": 330,
+   "hitstop": 0.09
+  },
+  "skill1": {
+   "name": "篮球投掷",
+   "type": "projectile",
+   "cost": 30,
+   "dmg": 16,
+   "speed": 620,
+   "kb": 250,
+   "startup": 10,
+   "active": 3,
+   "recovery": 12,
+   "range": 40
+  },
+  "skill2": {
+   "name": "直升机坠毁",
+   "type": "sky_slam",
+   "cost": 40,
+   "dmg": 25,
+   "radius": 230,
+   "kb": 380,
+   "startup": 14,
+   "active": 2,
+   "recovery": 16,
+   "hitstop": 0.1
+  }
+ },
+ "sprite": {
+  "sheet": "res://assets/fighters/laoda/sheet.png",
+  "scale": 0.5
+ }
+}

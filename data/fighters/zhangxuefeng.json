@@ -1,0 +1,86 @@
+{
+ "id": "zhangxuefeng",
+ "name": "张雪峰",
+ "title": "考研名嘴",
+ "side": "villain",
+ "body_color": [
+  0.25,
+  0.3,
+  0.4
+ ],
+ "element_color": [
+  0.35,
+  0.45,
+  0.6
+ ],
+ "auto_heal": {
+  "name": "雪碧",
+  "threshold": 0.4,
+  "amount": 30,
+  "cd": 18.0,
+  "icon": "res://assets/fx/sprite_bottle.png"
+ },
+ "stats": {
+  "hp": 110,
+  "walk": 130,
+  "jump_v": -430,
+  "dash_speed": 1050,
+  "energy_regen": 12,
+  "energy_max": 120,
+  "growth": {
+   "hp": 6,
+   "atk": 0.03
+  }
+ },
+ "moves": {
+  "light": {
+   "dmg": 6,
+   "startup": 4,
+   "active": 3,
+   "recovery": 6,
+   "range": 46,
+   "kb": 120,
+   "hitstop": 0.06
+  },
+  "heavy": {
+   "dmg": 11,
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "range": 58,
+   "kb": 300,
+   "hitstop": 0.08
+  },
+  "skill1": {
+   "name": "巧乐兹投掷",
+   "type": "projectile",
+   "texture": "res://assets/fighters/zhangxuefeng/qiaolezi.png",
+   "cost": 30,
+   "dmg": 15,
+   "speed": 600,
+   "kb": 240,
+   "startup": 10,
+   "active": 3,
+   "recovery": 11,
+   "range": 40
+  },
+  "skill2": {
+   "name": "巧乐兹环绕",
+   "type": "orbit",
+   "cost": 45,
+   "dmg": 8,
+   "count": 3,
+   "orbit_radius": 95,
+   "spin": 3.4,
+   "duration": 8.0,
+   "startup": 10,
+   "active": 3,
+   "recovery": 12,
+   "range": 40
+  }
+ },
+ "sprite": {
+  "sheet": "res://assets/fighters/zhangxuefeng/sheet.png",
+  "scale": 0.5
+ }
+}

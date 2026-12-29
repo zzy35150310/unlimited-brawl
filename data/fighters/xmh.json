@@ -1,0 +1,79 @@
+{
+ "id": "xmh",
+ "name": "四凤小熊猫",
+ "title": "诡异音频",
+ "side": "villain",
+ "body_color": [
+  0.4,
+  0.25,
+  0.15
+ ],
+ "element_color": [
+  0.3,
+  0.8,
+  0.6
+ ],
+ "stats": {
+  "hp": 80,
+  "walk": 175,
+  "jump_v": -520,
+  "energy_regen": 10,
+  "energy_max": 100,
+  "growth": {
+   "hp": 3,
+   "atk": 0.03
+  }
+ },
+ "moves": {
+  "light": {
+   "dmg": 6,
+   "startup": 3,
+   "active": 3,
+   "recovery": 5,
+   "range": 45,
+   "kb": 120,
+   "hitstop": 0.05
+  },
+  "heavy": {
+   "dmg": 12,
+   "startup": 8,
+   "active": 4,
+   "recovery": 11,
+   "range": 55,
+   "kb": 300,
+   "hitstop": 0.08
+  },
+  "skill1": {
+   "name": "诡异音波",
+   "type": "aoe",
+   "cost": 25,
+   "dmg": 12,
+   "radius": 160,
+   "startup": 6,
+   "active": 4,
+   "recovery": 8,
+   "kb": 260,
+   "hitstop": 0.06
+  },
+  "skill2": {
+   "name": "分身术",
+   "type": "summon",
+   "cost": 40,
+   "dmg": 20,
+   "startup": 10,
+   "active": 2,
+   "recovery": 12,
+   "radius": 200,
+   "kb": 340,
+   "hitstop": 0.1
+  }
+ },
+ "sprite": {
+  "sheet": "res://assets/fighters/xmh/sheet.png",
+  "scale": 0.5
+ },
+ "boss_unlock": true,
+ "learned": [
+  "k1"
+ ]
+}

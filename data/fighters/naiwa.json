@@ -1,0 +1,74 @@
+{
+  "id": "naiwa",
+  "name": "奶蛙",
+  "title": "呱呱小绿蛙",
+  "side": "villain",
+  "body_color": [
+    0.45,
+    0.85,
+    0.5
+  ],
+  "element_color": [
+    0.5,
+    0.95,
+    0.55
+  ],
+  "stats": {
+    "hp": 100,
+    "walk": 145,
+    "jump_v": -500,
+    "energy_regen": 11,
+    "energy_max": 100,
+    "growth": {
+      "hp": 5,
+      "atk": 0.03
+    }
+  },
+  "moves": {
+    "light": {
+      "dmg": 5,
+      "startup": 3,
+      "active": 3,
+      "recovery": 5,
+      "range": 44,
+      "kb": 110,
+      "hitstop": 0.05
+    },
+    "heavy": {
+      "dmg": 10,
+      "startup": 8,
+      "active": 4,
+      "recovery": 11,
+      "range": 56,
+      "kb": 300,
+      "hitstop": 0.08
+    },
+    "skill1": {
+      "name": "狂笑冲击",
+      "type": "aoe",
+      "cost": 30,
+      "dmg": 12,
+      "radius": 140,
+      "kb": 300,
+      "startup": 12,
+      "active": 2,
+      "recovery": 14,
+      "hitstop": 0.08
+    },
+    "skill2": {
+      "name": "呕吐喷射",
+      "type": "ground_zone",
+      "cost": 40,
+      "zone_dmg": 5,
+      "radius": 110,
+      "duration": 5.0,
+      "startup": 10,
+      "active": 2,
+      "recovery": 14
+    }
+  },
+  "sprite": {
+    "sheet": "res://assets/fighters/naiwa/sheet.png",
+    "scale": 0.5
+  }
+}

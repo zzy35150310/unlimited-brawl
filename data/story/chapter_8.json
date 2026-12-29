@@ -1,0 +1,55 @@
+{
+ "id": 8,
+ "title": "第8章 · 犬吠回廊",
+ "levels": [
+  {
+   "id": "c8_l0",
+   "enemy": "feidudu",
+   "arena": "citadel",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.59,
+    "reaction": 0.51,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 220
+   }
+  },
+  {
+   "id": "c8_l1",
+   "enemy": "dadajiao",
+   "arena": "citadel",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.71,
+    "reaction": 0.66,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 245
+   }
+  },
+  {
+   "id": "c8_l2",
+   "enemy": "dadajiao",
+   "arena": "citadel",
+   "enemy_hp_boost": 80,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 270
+   },
+   "boss": true
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "frame_w": 200,
+ "frame_h": 200,
+ "anims": {
+  "idle": {
+   "row": 0,
+   "fps": 3,
+   "frames": 2,
+   "loop": true,
+   "faces_left": false
+  },
+  "run": {
+   "row": 1,
+   "fps": 8,
+   "frames": 4,
+   "loop": true,
+   "faces_left": false
+  },
+  "jump": {
+   "row": 2,
+   "fps": 6,
+   "frames": 1,
+   "loop": false,
+   "faces_left": false
+  },
+  "fall": {
+   "row": 3,
+   "fps": 6,
+   "frames": 1,
+   "loop": false,
+   "faces_left": false
+  },
+  "attack_light": {
+   "row": 4,
+   "fps": 10,
+   "frames": 2,
+   "loop": false,
+   "faces_left": false
+  },
+  "attack_heavy": {
+   "row": 5,
+   "fps": 9,
+   "frames": 2,
+   "loop": false,
+   "faces_left": false
+  },
+  "hurt": {
+   "row": 6,
+   "fps": 6,
+   "frames": 1,
+   "loop": false,
+   "faces_left": false
+  },
+  "block": {
+   "row": 7,
+   "fps": 6,
+   "frames": 1,
+   "loop": true,
+   "faces_left": false
+  },
+  "ko": {
+   "row": 8,
+   "fps": 4,
+   "frames": 1,
+   "loop": true,
+   "faces_left": false
+  }
+ }
+}

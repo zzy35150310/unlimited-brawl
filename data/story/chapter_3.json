@@ -1,0 +1,55 @@
+{
+ "id": 3,
+ "title": "第3章 · 雪峰登场",
+ "levels": [
+  {
+   "id": "c3_l0",
+   "enemy": "pangmao",
+   "arena": "valley",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.44,
+    "reaction": 0.41,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 120
+   }
+  },
+  {
+   "id": "c3_l1",
+   "enemy": "zhangxuefeng",
+   "arena": "valley",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.61,
+    "reaction": 0.56,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 145
+   }
+  },
+  {
+   "id": "c3_l2",
+   "enemy": "zhangxuefeng",
+   "arena": "valley",
+   "enemy_hp_boost": 55,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 170
+   },
+   "boss": true
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": 20,
+ "title": "第20章 · 臭企鹅的石头",
+ "levels": [
+  {
+   "id": "c20_l0",
+   "enemy": "dadajiao",
+   "arena": "valley",
+   "enemy_hp_boost": 190,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {"exp": 500}
+  },
+  {
+   "id": "c20_l1",
+   "enemy": "jumao",
+   "arena": "valley",
+   "enemy_hp_boost": 190,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {"exp": 520}
+  },
+  {
+   "id": "c20_l2",
+   "enemy": "chouqie",
+   "arena": "valley",
+   "enemy_hp_boost": 340,
+   "ai": {
+    "aggression": 0.92,
+    "reaction": 0.9,
+    "block_chance": 0.7,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.05
+   },
+   "reward": {"exp": 600}
+  }
+ ]
+}

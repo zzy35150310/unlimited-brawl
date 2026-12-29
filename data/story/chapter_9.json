@@ -1,0 +1,55 @@
+{
+ "id": 9,
+ "title": "第9章 · 球场浪子",
+ "levels": [
+  {
+   "id": "c9_l0",
+   "enemy": "dadajiao",
+   "arena": "valley",
+   "enemy_hp_boost": 0,
+   "ai": {
+    "aggression": 0.62,
+    "reaction": 0.53,
+    "block_chance": 0.15,
+    "skill_chance": 0.15,
+    "mistake_rate": 0.3
+   },
+   "reward": {
+    "exp": 240
+   }
+  },
+  {
+   "id": "c9_l1",
+   "enemy": "zhaolaoshi",
+   "arena": "valley",
+   "enemy_hp_boost": 15,
+   "ai": {
+    "aggression": 0.73,
+    "reaction": 0.68,
+    "block_chance": 0.3,
+    "skill_chance": 0.35,
+    "mistake_rate": 0.18
+   },
+   "reward": {
+    "exp": 265
+   }
+  },
+  {
+   "id": "c9_l2",
+   "enemy": "zhaolaoshi",
+   "arena": "valley",
+   "enemy_hp_boost": 85,
+   "ai": {
+    "aggression": 0.7,
+    "reaction": 0.65,
+    "block_chance": 0.45,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 290
+   },
+   "boss": true
+  }
+ ]
+}

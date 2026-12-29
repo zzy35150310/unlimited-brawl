@@ -1,0 +1,54 @@
+{
+ "id": 16,
+ "title": "第16章 · 犬吠回廊",
+ "levels": [
+  {
+   "id": "c16_l0",
+   "enemy": "naiwa",
+   "arena": "valley",
+   "enemy_hp_boost": 110,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 380
+   }
+  },
+  {
+   "id": "c16_l1",
+   "enemy": "pangmao",
+   "arena": "valley",
+   "enemy_hp_boost": 110,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 400
+   }
+  },
+  {
+   "id": "c16_l2",
+   "enemy": "dadajiao",
+   "arena": "valley",
+   "enemy_hp_boost": 220,
+   "ai": {
+    "aggression": 0.92,
+    "reaction": 0.9,
+    "block_chance": 0.7,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 480
+   }
+  }
+ ]
+}

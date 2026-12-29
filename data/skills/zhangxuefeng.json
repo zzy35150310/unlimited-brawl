@@ -1,0 +1,106 @@
+{
+ "nodes": [
+  {
+   "id": "k1",
+   "name": "巧乐兹·强化",
+   "desc": "技能1伤害+6",
+   "cost": 1,
+   "requires": [],
+   "effects": {
+    "move_mods": {
+     "skill1.dmg": 6
+    }
+   },
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k2",
+   "name": "名师辅导",
+   "desc": "最大HP+25",
+   "cost": 1,
+   "requires": [
+    "k1"
+   ],
+   "effects": {
+    "stat_mods": {
+     "hp": 25
+    }
+   },
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k3",
+   "name": "高速行驶",
+   "desc": "技能2（高速冲刺）解锁",
+   "cost": 2,
+   "requires": [
+    "k1"
+   ],
+   "effects": {
+    "unlock_move": "skill2"
+   },
+   "icon": "res://assets/icons/wingfoot.png"
+  },
+  {
+   "id": "k4",
+   "name": "油门到底",
+   "desc": "技能2伤害+8",
+   "cost": 1,
+   "requires": [
+    "k3"
+   ],
+   "effects": {
+    "move_mods": {
+     "skill2.dmg": 8
+    }
+   },
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k5",
+   "name": "考研上岸",
+   "desc": "最大HP+40",
+   "cost": 2,
+   "requires": [
+    "k2"
+   ],
+   "effects": {
+    "stat_mods": {
+     "hp": 40
+    }
+   },
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k6",
+   "name": "巧妙话术",
+   "desc": "轻击伤害+3",
+   "cost": 2,
+   "requires": [
+    "k4"
+   ],
+   "effects": {
+    "move_mods": {
+     "light.dmg": 3
+    }
+   },
+   "icon": "res://assets/icons/flat-star.png"
+  },
+  {
+   "id": "k7",
+   "name": "雪峰奥义",
+   "desc": "重击伤害+6",
+   "cost": 3,
+   "requires": [
+    "k6",
+    "k5"
+   ],
+   "effects": {
+    "move_mods": {
+     "heavy.dmg": 6
+    }
+   },
+   "icon": "res://assets/icons/lightning-storm.png"
+  }
+ ]
+}

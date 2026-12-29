@@ -1,0 +1,55 @@
+{
+ "id": 12,
+ "title": "第12章 · 四凤小熊猫",
+ "levels": [
+  {
+   "id": "c12_l0",
+   "enemy": "chouqie",
+   "arena": "valley",
+   "enemy_hp_boost": 230,
+   "ai": {
+    "aggression": 0.82,
+    "reaction": 0.85,
+    "block_chance": 0.6,
+    "skill_chance": 0.6,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 270
+   }
+  },
+  {
+   "id": "c12_l1",
+   "enemy": "jumao",
+   "arena": "citadel",
+   "enemy_hp_boost": 242,
+   "ai": {
+    "aggression": 0.88,
+    "reaction": 0.91,
+    "block_chance": 0.64,
+    "skill_chance": 0.65,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 290
+   }
+  },
+  {
+   "id": "c12_l2",
+   "enemy": "xmh",
+   "arena": "valley",
+   "boss": true,
+   "enemy_hp_boost": 254,
+   "ai": {
+    "aggression": 0.94,
+    "reaction": 0.95,
+    "block_chance": 0.68,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 390
+   }
+  }
+ ]
+}

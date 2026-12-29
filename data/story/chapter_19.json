@@ -1,0 +1,49 @@
+{
+ "id": 19,
+ "title": "第19章 · 耄耋的纸筒",
+ "levels": [
+  {
+   "id": "c19_l0",
+   "enemy": "dadajiao",
+   "arena": "valley",
+   "enemy_hp_boost": 180,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {"exp": 480}
+  },
+  {
+   "id": "c19_l1",
+   "enemy": "niulai",
+   "arena": "valley",
+   "enemy_hp_boost": 180,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {"exp": 500}
+  },
+  {
+   "id": "c19_l2",
+   "enemy": "jumao",
+   "arena": "valley",
+   "enemy_hp_boost": 330,
+   "enemy_scale": 1.8,
+   "ai": {
+    "aggression": 0.92,
+    "reaction": 0.9,
+    "block_chance": 0.7,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.05
+   },
+   "reward": {"exp": 580}
+  }
+ ]
+}

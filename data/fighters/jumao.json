@@ -1,0 +1,55 @@
+{
+ "id": "jumao",
+ "name": "耄耋",
+ "title": "纸筒护法",
+ "stats": {
+  "hp": 105, "walk": 145, "jump_v": -450, "energy_max": 110, "energy_regen": 10,
+  "atk_mul": 1.05, "dash_speed": 900,
+  "growth": {"hp": 6, "atk": 0.03}
+ },
+ "sprite": {"sheet": "res://assets/fighters/jumao/sheet.png", "scale": 0.52},
+ "moves": {
+  "light": {"name": "猫爪拍", "dmg": 6, "startup": 4, "active": 3, "recovery": 6, "range": 46, "kb": 130, "hitstop": 0.06},
+  "heavy": {"name": "扑咬", "dmg": 12, "startup": 8, "active": 4, "recovery": 11, "range": 58, "kb": 310, "hitstop": 0.08},
+  "skill1": {
+   "name": "嘶吼猫头",
+   "type": "projectile",
+   "texture": "res://assets/fighters/jumao/cathead.png",
+   "cd": 8,
+   "dmg": 15,
+   "speed": 580,
+   "kb": 250,
+   "startup": 10,
+   "active": 3,
+   "recovery": 11,
+   "range": 40
+  },
+  "skill2": {
+   "name": "哈气",
+   "type": "aoe",
+   "cd": 14,
+   "dmg": 18,
+   "radius": 145,
+   "kb": 460,
+   "startup": 12,
+   "active": 4,
+   "recovery": 14,
+   "range": 40
+  },
+  "skill3": {
+   "name": "镭射眼",
+   "type": "beam",
+   "cd": 20,
+   "dmg": 30,
+   "beam_range": 700,
+   "eye_h": 62,
+   "thickness": 16,
+   "kb": 320,
+   "startup": 14,
+   "active": 3,
+   "recovery": 16,
+   "range": 40,
+   "hitstop": 0.1
+  }
+ }
+}

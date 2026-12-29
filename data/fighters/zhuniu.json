@@ -1,0 +1,25 @@
+{
+ "id": "zhuniu",
+ "name": "猪妞",
+ "title": "无敌豚鼠",
+ "side": "neutral",
+ "body_color": [0.9, 0.75, 0.4],
+ "element_color": [1.0, 0.5, 0.3],
+ "boss_unlock": true,
+ "learned": ["k1"],
+ "stats": {
+  "hp": 200,
+  "walk": 120,
+  "jump_v": -480,
+  "energy_regen": 8,
+  "energy_max": 100,
+  "growth": {"hp": 6, "atk": 0.02}
+ },
+ "moves": {
+  "light": {"dmg": 0, "startup": 3, "active": 3, "recovery": 5, "range": 45, "kb": 0, "hitstop": 0.0},
+  "heavy": {"dmg": 0, "startup": 8, "active": 4, "recovery": 11, "range": 55, "kb": 0, "hitstop": 0.0},
+  "skill1": {"name": "那咋了", "type": "emote", "cost": 0, "dmg": 0, "startup": 6, "active": 2, "recovery": 5, "hitstop": 0.0},
+  "skill2": {"name": "放下警惕", "type": "vulnerable", "cost": 0, "dmg": 0, "startup": 5, "active": 999, "recovery": 0, "hitstop": 0.0}
+ },
+ "sprite": {"sheet": "res://assets/fighters/zhuniu/sheet.png", "scale": 0.5}
+}

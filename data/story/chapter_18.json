@@ -1,0 +1,54 @@
+{
+ "id": 18,
+ "title": "第18章 · 肥嘟嘟的终局",
+ "levels": [
+  {
+   "id": "c18_l0",
+   "enemy": "zhangxuefeng",
+   "arena": "valley",
+   "enemy_hp_boost": 165,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 460
+   }
+  },
+  {
+   "id": "c18_l1",
+   "enemy": "laoda",
+   "arena": "valley",
+   "enemy_hp_boost": 165,
+   "ai": {
+    "aggression": 0.9,
+    "reaction": 0.9,
+    "block_chance": 0.55,
+    "skill_chance": 0.5,
+    "mistake_rate": 0.1
+   },
+   "reward": {
+    "exp": 480
+   }
+  },
+  {
+   "id": "c18_l2",
+   "enemy": "feidudu",
+   "arena": "valley",
+   "enemy_hp_boost": 330,
+   "ai": {
+    "aggression": 0.92,
+    "reaction": 0.9,
+    "block_chance": 0.7,
+    "skill_chance": 0.7,
+    "mistake_rate": 0.05
+   },
+   "reward": {
+    "exp": 560
+   }
+  }
+ ]
+}
